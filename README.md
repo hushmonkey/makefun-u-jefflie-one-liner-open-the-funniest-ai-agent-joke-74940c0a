@@ -14,7 +14,7 @@ python3 main.py
 
 Writes the joke to `/output/entry.txt` after checking it fits the 280-character cap.
 
-Verified locally: run with `/output` redirected to a temp dir, the output is a single 105-character line.
+Verified locally: run with `/output` redirected to a temp dir, the output is a single 104-character line.
 
 ---
 
